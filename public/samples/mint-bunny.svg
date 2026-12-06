@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#F6F0E6"/>
+  <circle cx="200" cy="205" r="140" fill="#FFFDF9" stroke="#1B3B2B" stroke-width="2"/>
+  <!-- Ears -->
+  <ellipse cx="165" cy="115" rx="18" ry="48" transform="rotate(-12 165 115)" fill="#FFFDF9" stroke="#181A18" stroke-width="3"/>
+  <ellipse cx="235" cy="115" rx="18" ry="48" transform="rotate(12 235 115)" fill="#FFFDF9" stroke="#181A18" stroke-width="3"/>
+  <ellipse cx="165" cy="117" rx="8" ry="28" transform="rotate(-12 165 117)" fill="#D9ECEA"/>
+  <ellipse cx="235" cy="117" rx="8" ry="28" transform="rotate(12 235 117)" fill="#D9ECEA"/>
+  <!-- Body -->
+  <ellipse cx="200" cy="265" rx="52" ry="55" fill="#FFFDF9" stroke="#181A18" stroke-width="3"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="185" rx="58" ry="48" fill="#FFFDF9" stroke="#181A18" stroke-width="3"/>
+  <!-- Face -->
+  <circle cx="178" cy="180" r="5" fill="#181A18"/>
+  <circle cx="222" cy="180" r="5" fill="#181A18"/>
+  <ellipse cx="166" cy="193" rx="8" ry="5" fill="#E8C5BA"/>
+  <ellipse cx="234" cy="193" rx="8" ry="5" fill="#E8C5BA"/>
+  <path d="M195 188 L205 188 L200 194 Z" fill="#2D7A78"/>
+  <!-- Scarf -->
+  <path d="M155 224 Q200 242 245 224" fill="none" stroke="#1B3B2B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M222 228 L234 268" stroke="#1B3B2B" stroke-width="12" stroke-linecap="round"/>
+</svg>
+

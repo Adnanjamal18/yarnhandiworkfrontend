@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#F6F0E6"/>
+  <circle cx="200" cy="200" r="142" fill="#FFFDF9" stroke="#2D7A78" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Crown -->
+  <path d="M135 215 L145 140 Q200 122 255 140 L265 215 Z" fill="#FFF9F0" stroke="#181A18" stroke-width="3"/>
+  <!-- Brim -->
+  <path d="M90 250 Q145 225 200 248 Q255 225 310 250 L265 215 L135 215 Z" fill="#1B3B2B" stroke="#181A18" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Band -->
+  <path d="M136 205 L264 205" stroke="#2D7A78" stroke-width="10"/>
+</svg>
+

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#F6F0E6"/>
+  <circle cx="200" cy="200" r="142" fill="#FFFDF9" stroke="#1B3B2B" stroke-width="2" stroke-dasharray="4 6"/>
+  <!-- Stems -->
+  <path d="M200 160 L200 310 M160 175 L195 305 M240 175 L205 305" stroke="#1B3B2B" stroke-width="5" stroke-linecap="round"/>
+  <!-- Leaves -->
+  <path d="M200 260 Q145 230 140 190 Q180 210 200 260 Z" fill="#1B3B2B"/>
+  <path d="M200 250 Q255 220 260 180 Q220 200 200 250 Z" fill="#254D3A"/>
+  <!-- Tulips -->
+  <path d="M140 165 C140 130, 180 130, 180 165 C180 185, 140 185, 140 165 Z" fill="#2D7A78" stroke="#181A18" stroke-width="2.5"/>
+  <path d="M220 165 C220 130, 260 130, 260 165 C260 185, 220 185, 220 165 Z" fill="#2D7A78" stroke="#181A18" stroke-width="2.5"/>
+  <path d="M178 145 C178 105, 222 105, 222 145 C222 170, 178 170, 178 145 Z" fill="#FFF5E6" stroke="#181A18" stroke-width="2.5"/>
+  <!-- Wrap cone -->
+  <path d="M150 255 L250 255 L200 335 Z" fill="#EFE4D2" stroke="#181A18" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M175 292 L225 292" stroke="#2D7A78" stroke-width="4" stroke-linecap="round"/>
+</svg>
+

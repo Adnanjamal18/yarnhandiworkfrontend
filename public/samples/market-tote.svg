@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#F6F0E6"/>
+  <circle cx="200" cy="205" r="145" fill="#FFFDF9" stroke="#2D7A78" stroke-width="2" stroke-dasharray="5 5"/>
+  <!-- Handles -->
+  <path d="M150 155 C150 85, 250 85, 250 155" fill="none" stroke="#1B3B2B" stroke-width="10" stroke-linecap="round"/>
+  <!-- Bag body -->
+  <path d="M115 155 L285 155 L300 305 Q200 322 100 305 Z" fill="#FFF9F0" stroke="#181A18" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Knit mesh lines -->
+  <path d="M122 195 Q200 212 278 195 M116 235 Q200 252 284 235 M110 275 Q200 292 290 275" fill="none" stroke="#1B3B2B" stroke-width="2" stroke-dasharray="6 5"/>
+  <!-- Teal ribbon bow -->
+  <circle cx="250" cy="158" r="7" fill="#2D7A78"/>
+  <path d="M250 158 L234 176 M250 158 L266 176" stroke="#2D7A78" stroke-width="4" stroke-linecap="round"/>
+</svg>
+

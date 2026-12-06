@@ -1,0 +1,45 @@
+.admin-login-modal {
+  width: 100%;
+  max-width: 420px;
+  background: var(--cream-bg);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 24px 60px rgba(24, 26, 24, 0.25);
+  overflow: hidden;
+}
+
+.admin-login-header {
+  background: var(--ink);
+  color: var(--cream-card);
+  padding: 1.3rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-login-header h2 {
+  font-size: 1.65rem;
+}
+
+.admin-login-header p {
+  font-size: 0.8rem;
+  color: #B9C8C3;
+  margin-top: 0.15rem;
+}
+
+.admin-login-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.admin-note {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  background: var(--cream-soft);
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--border-strong);
+}
+

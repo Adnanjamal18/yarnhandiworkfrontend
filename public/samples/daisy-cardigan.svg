@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#F6F0E6"/>
+  <circle cx="200" cy="200" r="145" fill="#FFFDF9" stroke="#1B3B2B" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Cardigan silhouette -->
+  <path d="M135 110 L170 95 Q200 112 230 95 L265 110 L315 170 L285 195 L265 165 L265 305 L135 305 L135 165 L115 195 L85 170 Z" fill="#FFF9F0" stroke="#181A18" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M200 107 L200 305" stroke="#1B3B2B" stroke-width="2.5"/>
+  <!-- Trim -->
+  <path d="M135 292 L265 292" stroke="#1B3B2B" stroke-width="8"/>
+  <!-- Daisy motifs -->
+  <g transform="translate(168 175)">
+    <circle cx="0" cy="-12" r="7" fill="#FAF6F0" stroke="#1B3B2B" stroke-width="1.5"/>
+    <circle cx="11" cy="-4" r="7" fill="#FAF6F0" stroke="#1B3B2B" stroke-width="1.5"/>
+    <circle cx="7" cy="10" r="7" fill="#FAF6F0" stroke="#1B3B2B" stroke-width="1.5"/>
+    <circle cx="-7" cy="10" r="7" fill="#FAF6F0" stroke="#1B3B2B" stroke-width="1.5"/>
+    <circle cx="-11" cy="-4" r="7" fill="#FAF6F0" stroke="#1B3B2B" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="6" fill="#2D7A78"/>
+  </g>
+  <g transform="translate(232 235)">
+    <circle cx="0" cy="-12" r="7" fill="#FAF6F0" stroke="#1B3B2B" stroke-width="1.5"/>
+    <circle cx="11" cy="-4" r="7" fill="#FAF6F0" stroke="#1B3B2B" stroke-width="1.5"/>
+    <circle cx="7" cy="10" r="7" fill="#FAF6F0" stroke="#1B3B2B" stroke-width="1.5"/>
+    <circle cx="-7" cy="10" r="7" fill="#FAF6F0" stroke="#1B3B2B" stroke-width="1.5"/>
+    <circle cx="-11" cy="-4" r="7" fill="#FAF6F0" stroke="#1B3B2B" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="6" fill="#2D7A78"/>
+  </g>
+  <!-- Buttons -->
+  <circle cx="192" cy="150" r="4" fill="#1B3B2B"/>
+  <circle cx="192" cy="195" r="4" fill="#1B3B2B"/>
+  <circle cx="192" cy="240" r="4" fill="#1B3B2B"/>
+</svg>
+
