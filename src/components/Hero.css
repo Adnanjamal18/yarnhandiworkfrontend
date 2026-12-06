@@ -1,6 +1,6 @@
 .hero-section {
   position: relative;
-  padding: 4.5rem 0 4rem;
+  padding: clamp(2.25rem, 5vw, 4.5rem) 0 clamp(2.5rem, 5vw, 4rem);
   overflow: hidden;
   background: radial-gradient(circle at 88% 18%, rgba(45, 122, 120, 0.1), transparent 42%),
     radial-gradient(circle at 10% 82%, rgba(27, 59, 43, 0.08), transparent 38%),
@@ -11,7 +11,7 @@
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   align-items: center;
-  gap: 3.5rem;
+  gap: clamp(2rem, 4vw, 3.5rem);
 }
 
 .hero-pill {
@@ -82,7 +82,9 @@
 .hero-showcase {
   position: relative;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
 }
 
 .hero-arch-card {
@@ -91,9 +93,15 @@
   background: var(--cream-card);
   border: 1.5px solid var(--border-strong);
   border-radius: 210px 210px 28px 28px;
-  padding: 1.25rem;
+  padding: clamp(0.9rem, 2.5vw, 1.25rem);
   box-shadow: var(--shadow-card);
   position: relative;
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.hero-arch-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(27, 59, 43, 0.11);
 }
 
 .hero-arch-inner {
@@ -120,45 +128,55 @@
 }
 
 .hero-arch-caption h3 {
-  font-size: 1.3rem;
+  font-size: clamp(1.2rem, 3vw, 1.38rem);
   color: var(--ink);
-  margin-bottom: 0.1rem;
+  margin-bottom: 0.15rem;
+  line-height: 1.15;
 }
 
 .hero-arch-caption span {
-  font-size: 0.82rem;
+  font-size: 0.84rem;
   color: var(--teal);
   font-weight: 600;
 }
 
-.hero-floating-badge {
-  position: absolute;
-  bottom: 22px;
-  left: -14px;
+.hero-studio-note {
+  width: 100%;
+  max-width: 400px;
   background: var(--dark-green);
   color: var(--cream-card);
-  padding: 0.75rem 1.1rem;
+  padding: 0.85rem 1.25rem;
   border-radius: var(--radius-md);
-  box-shadow: 0 12px 24px rgba(27, 59, 43, 0.22);
-  font-size: 0.82rem;
+  box-shadow: 0 10px 24px rgba(27, 59, 43, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.84rem;
   line-height: 1.35;
 }
 
-.hero-floating-badge strong {
+.hero-studio-note strong {
   display: block;
   font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.15rem;
+  font-size: 1.2rem;
   color: #D7ECEA;
+}
+
+.hero-studio-note-tag {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.12);
+  color: #D7ECEA;
+  white-space: nowrap;
 }
 
 @media (max-width: 900px) {
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
-
-  .hero-floating-badge {
-    left: 10px;
+    gap: 2.25rem;
   }
 }
 

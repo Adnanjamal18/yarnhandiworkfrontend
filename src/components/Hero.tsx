@@ -79,10 +79,14 @@ const Hero: React.FC<HeroProps> = ({
                 </div>
               </div>
             </div>
-            <div className="hero-floating-badge">
+          </div>
+
+          <div className="hero-studio-note">
+            <div>
               <strong>Every Stitch Counts</strong>
               Made to order in your palette
             </div>
+            <span className="hero-studio-note-tag">Custom Colors</span>
           </div>
         </div>
       </div>

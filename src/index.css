@@ -54,7 +54,7 @@ button, input, textarea, select {
 .container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 clamp(1.15rem, 4vw, 2rem);
 }
 
 .btn {
